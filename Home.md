@@ -10,3 +10,7 @@ Notes:
 
  - Differentiate build identifiers
  - Differentiate JRE/JDK builds
+
+== VDR
+
+https://github.com/package-url/purl-spec/blob/version-range-spec/VERSION-RANGE-SPEC.rst#using-version-range-specifiers
